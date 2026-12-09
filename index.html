@@ -444,6 +444,22 @@ html{scroll-behavior:auto;}
 .resume-card .cert-info a{color:var(--accent);display:inline-block;margin-top:10px;font-size:.9rem;}
 @media(max-width:640px){.resume-preview{aspect-ratio:auto;min-height:150px;display:grid;place-items:center;}.resume-preview iframe{display:none;}.resume-mobile-note{display:block;text-align:center;color:var(--text-muted);padding:24px;}}
 @media(min-width:1001px) and (max-width:1250px){.nav-links{gap:10px!important;}.nav-links a{font-size:.8rem!important;}}
+
+/* Education and certification layout refinements */
+#certifications .cert-list{max-width:800px;margin-inline:auto;}
+#certifications .cert-photo{aspect-ratio:1.41/1;}
+section#education{padding-bottom:32px;}
+section#resume{padding-top:32px;}
+#education .edu-item{padding:26px 24px;}
+#education .edu-item h3{font-size:1.12rem;}
+#education .edu-item p{font-size:.92rem;}
+@media(max-width:640px){
+  #certifications .cert-list{max-width:100%;}
+  #education .edu-item{padding:18px 12px;}
+  #education .edu-item h3{font-size:1.05rem;}
+  section#education{padding-bottom:20px!important;}
+  section#resume{padding-top:20px!important;}
+}
 </style>
 <noscript><style>.reveal,.hero-tag,.hero-greet,.hero h1,.hero-role,.hero-sub,.hero-ctas,.hero-portrait-col{opacity:1!important;transform:none!important}</style></noscript>
 </head>
