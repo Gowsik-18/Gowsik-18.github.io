@@ -435,6 +435,15 @@ html{scroll-behavior:auto;}
 #projects .reveal[style*="grid-template-columns"] > div > div,#projects article > div[style*="repeat(4"]{row-gap:16px!important;column-gap:12px!important;}
 #projects .reveal[style*="grid-template-columns"] > div > div p,#projects article > div[style*="repeat(4"] p{margin:6px 0!important;line-height:1.5;}
 @media(max-width:540px){#projects article > div[style*="repeat(4"]{grid-template-columns:repeat(2,minmax(0,1fr))!important;}}
+
+.resume-preview{position:relative;aspect-ratio:210/297;background:var(--bg);overflow:hidden;}
+.resume-preview iframe{width:100%;height:100%;border:0;pointer-events:none;}
+.resume-preview-link{position:absolute;inset:0;display:block;}
+.resume-preview-link:focus-visible{outline-offset:-4px;}
+.resume-mobile-note{display:none;}
+.resume-card .cert-info a{color:var(--accent);display:inline-block;margin-top:10px;font-size:.9rem;}
+@media(max-width:640px){.resume-preview{aspect-ratio:auto;min-height:150px;display:grid;place-items:center;}.resume-preview iframe{display:none;}.resume-mobile-note{display:block;text-align:center;color:var(--text-muted);padding:24px;}}
+@media(min-width:1001px) and (max-width:1250px){.nav-links{gap:10px!important;}.nav-links a{font-size:.8rem!important;}}
 </style>
 <noscript><style>.reveal,.hero-tag,.hero-greet,.hero h1,.hero-role,.hero-sub,.hero-ctas,.hero-portrait-col{opacity:1!important;transform:none!important}</style></noscript>
 </head>
@@ -453,6 +462,7 @@ html{scroll-behavior:auto;}
       <li><a href="#certifications">Certifications</a></li>
 
       <li><a href="#education">Education</a></li>
+      <li><a href="#resume">Resume</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul></nav>
     <a href="#contact" class="nav-cta">Let's Connect</a>
@@ -474,6 +484,7 @@ html{scroll-behavior:auto;}
   <a href="#certifications">Certifications</a>
 
   <a href="#education">Education</a>
+  <a href="#resume">Resume</a>
   <a href="#contact">Contact</a>
 </nav>
 
@@ -758,6 +769,28 @@ html{scroll-behavior:auto;}
   </div>
 </section>
 
+
+<!-- RESUME -->
+<section id="resume" aria-labelledby="resume-heading">
+  <div class="wrap">
+    <div class="section-head reveal"><h2 id="resume-heading">Resume</h2></div>
+    <div class="cert-list reveal">
+      <article class="cert-card resume-card">
+        <div class="resume-preview">
+          <iframe src="Gowsik%20Roshan%20V%20Resume.pdf#toolbar=0&amp;navpanes=0&amp;view=Fit" title="Resume PDF preview" loading="lazy" tabindex="-1" aria-hidden="true"></iframe>
+          <span class="resume-mobile-note">PDF Resume<br>Tap to view the full document</span>
+          <a class="resume-preview-link" href="Gowsik%20Roshan%20V%20Resume.pdf" target="_blank" rel="noopener" aria-label="View full resume PDF (opens in a new tab)"></a>
+        </div>
+        <div class="cert-info">
+          <span class="cert-issuer">Digital Marketer</span>
+          <h3>Gowsik Roshan V</h3>
+          <p>Professional Resume · PDF</p>
+          <a href="Gowsik%20Roshan%20V%20Resume.pdf" target="_blank" rel="noopener">View Full Resume &#8599;</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
 
 <!-- CONTACT -->
 <section id="contact" style="background:var(--surface);">
