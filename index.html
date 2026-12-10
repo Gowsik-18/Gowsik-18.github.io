@@ -460,6 +460,9 @@ section#resume{padding-top:32px;}
   section#education{padding-bottom:20px!important;}
   section#resume{padding-top:20px!important;}
 }
+
+.resume-mobile-image,.resume-mobile-actions{display:none;}
+@media(max-width:900px){.resume-preview{aspect-ratio:210/297;min-height:0;display:block;}.resume-preview iframe,.resume-mobile-note{display:none;}.resume-mobile-image{display:block;width:100%;height:100%;object-fit:contain;}.resume-desktop-action{display:none!important;}.resume-mobile-actions{display:flex;gap:16px;flex-wrap:wrap;}}
 </style>
 <noscript><style>.reveal,.hero-tag,.hero-greet,.hero h1,.hero-role,.hero-sub,.hero-ctas,.hero-portrait-col{opacity:1!important;transform:none!important}</style></noscript>
 </head>
@@ -794,14 +797,15 @@ section#resume{padding-top:32px;}
       <article class="cert-card resume-card">
         <div class="resume-preview">
           <iframe src="Gowsik%20Roshan%20V%20Resume.pdf#toolbar=0&amp;navpanes=0&amp;view=Fit" title="Resume PDF preview" loading="lazy" tabindex="-1" aria-hidden="true"></iframe>
-          <span class="resume-mobile-note">PDF Resume<br>Tap to view the full document</span>
-          <a class="resume-preview-link" href="Gowsik%20Roshan%20V%20Resume.pdf" target="_blank" rel="noopener" aria-label="View full resume PDF (opens in a new tab)"></a>
+          <img class="resume-mobile-image" src="resume-preview.webp" alt="Preview of Gowsik Roshan V resume" loading="lazy" width="1489" height="2105">
+          <a class="resume-preview-link resume-desktop-action" href="Gowsik%20Roshan%20V%20Resume.pdf" target="_blank" rel="noopener" aria-label="View full resume PDF (opens in a new tab)"></a>
+          <a class="resume-preview-link resume-mobile-image" href="resume-preview.webp" target="_blank" rel="noopener" aria-label="View full resume image"></a>
         </div>
         <div class="cert-info">
           <span class="cert-issuer">Digital Marketer</span>
           <h3>Gowsik Roshan V</h3>
           <p>Professional Resume · PDF</p>
-          <a href="Gowsik%20Roshan%20V%20Resume.pdf" target="_blank" rel="noopener">View Full Resume &#8599;</a>
+          <a class="resume-desktop-action" href="Gowsik%20Roshan%20V%20Resume.pdf" target="_blank" rel="noopener">View Full Resume &#8599;</a><div class="resume-mobile-actions"><a href="resume-preview.webp" target="_blank" rel="noopener">View Full Resume &#8599;</a><a href="Gowsik%20Roshan%20V%20Resume.pdf" download>Download PDF</a></div>
         </div>
       </article>
     </div>
